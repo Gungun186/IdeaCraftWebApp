@@ -1,0 +1,6 @@
+{
+  "name": "IdeaCraft",
+  "description": "An AI-powered personalized learning and project development platform for students to discover, build, track, and showcase projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
