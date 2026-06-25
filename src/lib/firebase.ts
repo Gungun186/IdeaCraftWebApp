@@ -4,12 +4,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Configured from firebase-applet-config.json
 const firebaseConfig = {
-  apiKey: "AIzaSyDWOOuEGpFMJ844LOh9FLRDxC-5XpgnFII",
-  authDomain: "practical-journey-j6vd8.firebaseapp.com",
-  projectId: "practical-journey-j6vd8",
-  storageBucket: "practical-journey-j6vd8.firebasestorage.app",
-  messagingSenderId: "323856153616",
-  appId: "1:323856153616:web:738d68cb0345d57f019e95"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
